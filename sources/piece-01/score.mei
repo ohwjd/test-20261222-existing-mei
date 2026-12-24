@@ -4,7 +4,7 @@
    <meiHead xml:id="meiHead-1">
       <fileDesc xml:id="fileDesc-1">
          <titleStmt xml:id="titleStmt-1">
-            <title xml:id="title-1"></title>
+            <title xml:id="title-1"/>
             <respStmt xml:id="respStmt-2">
                <persName xml:id="persName-2" role="contributor" auth="GitHub" codedval="38179254">ohwjd</persName>
             </respStmt>
@@ -25,6 +25,10 @@
             </application>
             <application xml:id="app-uploaded-encoding">
                <name xml:id="name-2">Uploaded encoding</name>
+            </application>
+            <application xml:id="azrqf3" startdate="2026-12-24T23:46:41" version="1.8.2" enddate="2026-12-24T23:46:41">
+               <name xml:id="n9ltbdz1">mei-friend</name>
+               <p xml:id="pxtcpm5">First edit by mei-friend 1.8.2.</p>
             </application>
          </appInfo>
       </encodingDesc>
@@ -241,7 +245,7 @@
                   <measure xml:id="measure-1" n="1" facs="#zone-1-1">
                      <staff xml:id="m1s1" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="m1s1l1" n="1">
-                           <note xml:id="n00001" pname="e" oct="6" dur="4"/>
+                           <note xml:id="n00001" dur="4" oct="6" pname="d"/>
                            <note xml:id="n00002" pname="e" oct="6" accid="s" dur="4"/>
                            <note xml:id="n00003" pname="f" oct="6" accid.ges="s" dur="4"/>
                            <rest xml:id="r00004" dur="4"/>
