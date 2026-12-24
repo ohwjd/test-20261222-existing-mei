@@ -7,6 +7,7 @@
             <title xml:id="title-1"></title>
             <respStmt xml:id="respStmt-2">
                <persName xml:id="persName-2" role="contributor" auth="GitHub" codedval="38179254">ohwjd</persName>
+               <persName role="contributor" auth="GitHub" codedval="297915765">ohwjdev</persName>
             </respStmt>
          </titleStmt>
          <pubStmt xml:id="pubStmt-1">
@@ -25,6 +26,9 @@
             </application>
             <application xml:id="app-uploaded-encoding">
                <name xml:id="name-2">Uploaded encoding</name>
+            </application>
+            <application xml:id="app-mei-friend">
+               <name>mei-friend</name>
             </application>
          </appInfo>
       </encodingDesc>
@@ -98,6 +102,14 @@
             </respStmt>
             <changeDesc>
                <p>Set the score definition (P0007)</p>
+            </changeDesc>
+         </change>
+         <change n="9" isodate="2026-12-24">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Encoding of T0001 accepted.</p>
             </changeDesc>
          </change>
       </revisionDesc>
@@ -241,7 +253,7 @@
                   <measure xml:id="measure-1" n="1" facs="#zone-1-1">
                      <staff xml:id="m1s1" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="m1s1l1" n="1">
-                           <note xml:id="n00001" pname="e" oct="6" dur="4"/>
+                           <note xml:id="n00001" dur="4" oct="6" pname="d"/>
                            <note xml:id="n00002" pname="e" oct="6" accid="s" dur="4"/>
                            <note xml:id="n00003" pname="f" oct="6" accid.ges="s" dur="4"/>
                            <rest xml:id="r00004" dur="4"/>
